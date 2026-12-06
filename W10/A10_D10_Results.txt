@@ -1,0 +1,4 @@
+Measured speeds for dataset 'A10_D100.txt':
+ - Built-in sorted 21000 ns
+ - Buble sort 421700 ns
+ - Quick sort 74100 ns
